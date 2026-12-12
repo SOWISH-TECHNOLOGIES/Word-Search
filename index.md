@@ -89,5 +89,5 @@ We may update our Privacy Policy from time to time. We will notify you of any ch
 If you have any questions, concerns, or requests regarding this Privacy Policy, please contact us at:
 
 * **Developer Name**: SOWISH TECHNOLOGIES
-* **GitHub Repository**: https://github.com/SOWISH-TECHNOLOGIES/Word-Search
-* **Support Email**: *digitaldragon2121@gmail.com*
+* **GitHub Repository**: https://sowish-technologies.github.io/Word-Search/
+* * **Support Email**: *digitaldragon2121@gmail.com*
